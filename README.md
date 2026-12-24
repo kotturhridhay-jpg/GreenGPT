@@ -431,7 +431,8 @@ This reduces the number of independently learned parameters.
 
 ### ScientificShaun Training Pipeline
 
-ScientificShaun includes a dedicated data-processing and training system.
+ScientificShaun includes a dedicated data-processing and training system. It's trained on arxiv-papers-0000.json.gz in:
+https://huggingface.co/datasets/common-pile/arxiv_papers_filtered/tree/main
 
 **1. Dataset loading**
 
