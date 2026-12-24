@@ -251,11 +251,7 @@ SwiGLU replaces the traditional ReLU-based feed-forward network with a gated arc
 
 Its mathematical formulation is:
 
-\[
-\operatorname{SwiGLU}(x)
-=
-W_3\left(\operatorname{SiLU}(W_1x)\odot W_2x\right)
-\]
+SwiGLU(x) = W3(SiLU(W1x) ⊙ W2x)
 
 The gating mechanism combines two transformed representations before projecting the result back into the model dimension.
 
@@ -425,11 +421,7 @@ Multiple query heads share key/value representations, reducing key/value project
 
 The feed-forward network uses a gated SiLU-based architecture:
 
-\[
-\operatorname{SwiGLU}(x)
-=
-W_3\left(\operatorname{SiLU}(W_1x)\odot W_2x\right)
-\]
+SwiGLU(x) = W3(SiLU(W1x) ⊙ W2x)
 
 #### Tied Embeddings
 
