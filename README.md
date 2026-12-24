@@ -140,4 +140,4 @@ python StarkGPT.py --steps 5000 --batch-size 64 --seq-len 256
 
 ---
 
-**Understanding Intelligence, One Token at a Time.** 🤖
+**Understanding Intelligence, One Token at a Time.** 🤖 - Upadte this readme
