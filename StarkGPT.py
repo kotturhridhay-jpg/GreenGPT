@@ -677,8 +677,8 @@ def main():
         f"Dataset: {len(data):,} characters | vocabulary: {vocab_size} unique characters")
     print(f"Source : {data_path}")
     print(
-        f"Split  : {len(train_data):,} train ({1 - args.val_fraction:.0%}) | "
-        f"{len(val_data):,} validation ({args.val_fraction:.0%})"
+        f"Split  : {len(train_data):,} Train ({1 - args.val_fraction:.0%}) | "
+        f"{len(val_data):,} Validation ({args.val_fraction:.0%})"
     )
     print(
         "Building ShaunGPT: "
@@ -727,7 +727,7 @@ def main():
         if step == 1 or step % 50 == 0 or step == args.steps:
             print(
                 f"Step [{step:04d}/{args.steps:04d}] | "
-                f"training loss: {train_loss.item():.4f}"
+                f"Training loss: {train_loss.item():.4f}"
             )
 
         should_evaluate = (
@@ -739,8 +739,8 @@ def main():
                 args.seq_len, args.eval_batches
             )
             print(
-                f"  Evaluation | train loss: {final_losses['train']:.4f} | "
-                f"validation loss: {final_losses['val']:.4f}"
+                f"  Evaluation | Train loss: {final_losses['train']:.4f} | "
+                f"Validation loss: {final_losses['val']:.4f}"
             )
 
         if args.sample_every and (
